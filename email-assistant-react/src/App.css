@@ -1,0 +1,133 @@
+/* App.css */
+
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px 0;
+}
+
+/* Container styling */
+.MuiContainer-root {
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  padding: 40px !important;
+}
+
+/* Typography enhancements */
+.MuiTypography-h3 {
+  color: #333;
+  font-weight: 700 !important;
+  text-align: center;
+  margin-bottom: 32px !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* TextField styling */
+.MuiTextField-root {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.MuiOutlinedInput-root {
+  transition: all 0.3s ease;
+}
+
+.MuiOutlinedInput-root:hover {
+  background-color: #f0f1f3;
+}
+
+.MuiOutlinedInput-root.Mui-focused {
+  background-color: white;
+}
+
+/* Button styling */
+.MuiButton-contained {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  padding: 12px 24px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  font-size: 16px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4) !important;
+  transition: all 0.3s ease !important;
+}
+
+.MuiButton-contained:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6) !important;
+}
+
+.MuiButton-contained:disabled {
+  background: #ccc !important;
+  box-shadow: none !important;
+}
+
+.MuiButton-outlined {
+  border: 2px solid #667eea !important;
+  color: #667eea !important;
+  padding: 10px 24px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  font-size: 16px !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
+}
+
+.MuiButton-outlined:hover {
+  background-color: #667eea !important;
+  color: white !important;
+  transform: translateY(-2px);
+}
+
+/* Select styling */
+.MuiSelect-select {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+/* Error message styling */
+.MuiTypography-root[color="error"] {
+  background-color: #fee;
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 4px solid #f44336;
+  margin-top: 16px;
+}
+
+/* Loading state */
+.MuiCircularProgress-root {
+  color: white !important;
+}
+
+/* Generated reply section */
+.MuiBox-root {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .MuiContainer-root {
+    padding: 24px !important;
+    margin: 10px;
+  }
+
+  .MuiTypography-h3 {
+    font-size: 2rem !important;
+  }
+}
